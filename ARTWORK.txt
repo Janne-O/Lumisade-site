@@ -1,0 +1,6 @@
+Lumisade winter photograph
+
+Source: OpenAI’s built-in image generation tool. The JPEG in dist/assets/winter-lake.jpg is the optimized website copy.
+
+Prompt
+Use case: photorealistic-natural. Asset type: full-bleed homepage hero for a Finnish independent software studio called Lumisade. Create a cinematic premium editorial photograph of a Scandinavian boreal forest in snowfall at blue hour, viewed from the margin of a broad snow-covered frozen lake. Wide panoramic 2.5:1 landscape composition. The right half contains a distinct stand of snow-laden spruce and Scots pine, a closer pine rising in the right third, fine falling flakes softly lit, and a pale luminous blue-gray clearing between trees. The left 45 percent is dark open negative space of blue-black night, minimal low-contrast distant treeline and subtle clean texture, naturally readable as an area for white web text overlay. Layered silhouettes, navy-black shadows, cold desaturated cyan, silver-blue snow, slight optical grain and atmospheric depth. Winter stillness, natural photography, no people, no cabins, no mountains, no city, no text, no marks or typography, no watermark, no frame. Keep the horizon low to middle and no bright sky on the far left.
