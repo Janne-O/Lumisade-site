@@ -26,8 +26,7 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.0
 .skip-link:focus { transform: translateY(0); }
 
 .header { min-height: 79px; display: flex; align-items: center; justify-content: space-between; gap: .75rem 1.5rem; border-bottom: 1px solid #b6d2e23d; }
-.brand { display: inline-flex; gap: .65rem; align-items: center; flex-shrink: 0; font: 600 1.33rem/1 var(--font-display); letter-spacing: -.02em; text-decoration: none; }
-.brand img { flex: none; }
+.brand { flex-shrink: 0; font: 600 1.33rem/1 var(--font-display); letter-spacing: -.02em; text-decoration: none; }
 .header-nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: .45rem 1.75rem; }
 .header-nav a { font-size: .94rem; font-weight: 600; text-decoration: none; }
 .header-nav a:hover, .header-nav a[aria-current] { text-decoration: underline; }
@@ -36,9 +35,8 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.0
   background: linear-gradient(90deg, #06141cd9 0%, #06141c63 49%, #06141c0a 85%), url("winter-lake.jpg") center 57% / cover, var(--night);
   color: #f7fbfa;
 }
-.home-hero { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: clamp(29rem, 42vw, 37rem); padding-block: 4rem 5.2rem; }
-.home-hero h1 { font-size: clamp(5rem, 11vw, 10.1rem); line-height: .96; letter-spacing: -.084em; margin-left: -.045em; }
-.home-hero p { color: #e4eff2; font-size: clamp(1.12rem, 2.2vw, 1.48rem); line-height: 1.45; max-width: 27rem; margin-block: 1.7rem 2rem; }
+.home-hero { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: clamp(22rem, 36vw, 30rem); padding-block: 3.75rem 4.5rem; }
+.home-hero h1 { color: #e4eff2; font: 450 clamp(1.25rem, 2.3vw, 1.75rem)/1.4 var(--font-body); letter-spacing: -.02em; max-width: 28rem; margin-bottom: 1.65rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; min-height: 47px; padding: .65rem 1.14rem; font-size: .95rem; line-height: 1.3; font-weight: 680; text-decoration: none; border: 1px solid transparent; border-radius: .35rem; }
 .button-frost { background: var(--frost); color: #143144; }
 .button-frost:hover { background: #e8f7fb; }
@@ -111,14 +109,12 @@ h1, h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.0
 @media (max-width: 650px) {
   .shell, .plain-page { width: calc(100% - 2.5rem); }
   .header { min-height: 69px; }
-  .brand { font-size: 1.13rem; gap: .42rem; }
-  .brand img { width: 25px; height: 25px; }
+  .brand { font-size: 1.13rem; }
   .header-nav { gap: .18rem .85rem; }
   .header-nav a { font-size: .89rem; }
   .winter { background-position: 63% center; }
-  .home-hero { min-height: 25rem; padding-block: 3.2rem 3.75rem; }
-  .home-hero h1 { font-size: clamp(4.05rem, 15vw, 6.05rem); }
-  .home-hero p { max-width: 17rem; margin-block: 1.28rem 1.5rem; }
+  .home-hero { min-height: 18rem; padding-block: 2.6rem 3.1rem; }
+  .home-hero h1 { max-width: 19rem; margin-bottom: 1.3rem; }
   .app-grid, .product-hero, .feature-grid { grid-template-columns: minmax(0, 1fr); }
   .app-grid { gap: 1rem; }
   .app-body { padding: 1.25rem; }
